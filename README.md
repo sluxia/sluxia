@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sluxia Open Source
 
-<!--
-**sluxia/sluxia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source projects published by Sluxia (sluxia.com). Focused on building
+company-grade tools that let businesses work with AI safely.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **akachi** — Company OS with a PII blocker: lets businesses interact with
+  AI without leaking customer data.
+  → [github.com/sluxia/akachi](https://github.com/sluxia/akachi)
+
+## How to contribute
+
+- Found a bug or have an idea? Open an issue on the relevant repo.
+- For security concerns, email us first: security@sluxia.com
+
+## Contact
+
+- Website: [sluxia.com](https://sluxia.com)
+- Partnerships: partnerships@sluxia.com
